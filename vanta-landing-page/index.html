@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VANTA — Work Smarter. Achieve More.</title>
+<meta name="description" content="VANTA is a fictional AI-powered productivity and project management platform. Portfolio demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23745BEB'/><path d='M8 9l8 15 8-15' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-task" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l2 5.5L19.5 10 14 12l-2 5.5L10 12 4.5 10 10 8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M18.5 16v4M16.5 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 19c.6-3 2.7-4.7 5.5-4.7s4.9 1.7 5.5 4.7M15.5 14.6c2.4-.3 4.3.9 5 3.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 6h3a3 3 0 013 3v.5M8.5 18h3a3 3 0 003-3v-.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#top" class="logo" aria-label="VANTA home"><span class="logo__mark"><svg viewBox="0 0 32 32" width="18" height="18"><path d="M7 9l9 15 9-15" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>VANTA</a>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#showcase">Product</a><a href="#features">Features</a><a href="#benefits">Solutions</a><a href="#pricing">Pricing</a><a href="#faq">Resources</a>
+      <div class="menu__cta"><a href="#signup" class="link">Sign In</a><a href="#signup" class="btn btn--dark">Get Started</a></div>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="pill"><span class="dot"></span>Demo product · Work smarter. Achieve more.</p>
+      <h1>Make every workday your best one.</h1>
+      <p class="lead">Plan smarter, collaborate faster, and bring every project together with one powerful workspace.</p>
+      <div class="actions"><a href="#signup" class="btn btn--accent">Start Free Trial</a><a href="#features" class="btn btn--ghost">Explore Features</a></div>
+      <ul class="trust"><li><svg width="16" height="16"><use href="#i-check"/></svg>Free plan, no card</li><li><svg width="16" height="16"><use href="#i-check"/></svg>Set up in 5 minutes</li><li><svg width="16" height="16"><use href="#i-check"/></svg>Cancel anytime</li></ul>
+    </div>
+    <div class="hero__vis" aria-label="Product preview">
+      <div class="mock">
+        <div class="mock__bar"><i></i><i></i><i></i></div>
+        <div class="mock__body">
+          <h3>Launch week</h3>
+          <div class="ring" role="img" aria-label="72 percent complete"><b>72%</b></div>
+          <div class="chip chip--done">Design review<span>Done</span></div>
+          <div class="chip">Write release notes<span>Today</span></div>
+          <div class="chip">Prep customer demo<span>Thu</span></div>
+        </div>
+      </div>
+      <div class="float f1"><svg width="20" height="20"><use href="#i-ai"/></svg><div><b>AI suggestion</b><small>Move QA to Tuesday</small></div></div>
+      <div class="float f2"><div class="avs"><i>A</i><i>M</i><i>J</i></div><small>3 teammates online</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="proof-h">
+  <div class="wrap">
+    <h2 id="proof-h" class="proof__t">Trusted by modern teams.</h2>
+    <ul class="logos" aria-label="Placeholder company names"><li>Northwind</li><li>Lumen&amp;Co</li><li>Brightloop</li><li>Kestrel</li><li>Orbitly</li><li>Fernhill</li></ul>
+    <dl class="stats">
+      <div><dt>Tasks organized</dt><dd><span data-count="2400000" data-suffix="+">0</span></dd></div>
+      <div><dt>Teams onboarded</dt><dd><span data-count="18000" data-suffix="+">0</span></dd></div>
+      <div><dt>Hours saved weekly</dt><dd><span data-count="6" data-suffix=" hrs">0</span></dd></div>
+      <div><dt>Satisfaction score</dt><dd><span data-count="98" data-suffix="%">0</span></dd></div>
+    </dl>
+    <p class="note">Fictional demo statistics for portfolio purposes. Not real business claims.</p>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="head"><h2>Everything your team needs, in one place.</h2><p>Six tools that replace a pile of tabs, spreadsheets, and status meetings.</p></div>
+    <div class="cards">
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-task"/></svg></span><h3>Smart Task Management</h3><p>Capture tasks fast, set priorities, and see what to do next without digging.</p></article>
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-ai"/></svg></span><h3>AI Productivity Assistant</h3><p>Get plans, summaries, and deadline warnings drafted for you in seconds.</p></article>
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-team"/></svg></span><h3>Real-Time Collaboration</h3><p>Comment, assign, and edit together. Everyone sees changes as they happen.</p></article>
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-chart"/></svg></span><h3>Project Analytics</h3><p>Track progress, workload, and delivery speed with clear live charts.</p></article>
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-flow"/></svg></span><h3>Workflow Automation</h3><p>Turn repeat steps into rules: assign, notify, and move tasks automatically.</p></article>
+      <article class="card reveal"><span class="ico"><svg width="26" height="26"><use href="#i-cal"/></svg></span><h3>Team Scheduling</h3><p>Plan around real availability, time zones, and deadlines in one calendar.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="showcase">
+  <div class="wrap">
+    <div class="head head--l"><h2>See your whole project at a glance.</h2><p>A live, HTML-and-CSS preview of the VANTA workspace.</p></div>
+    <div class="dash" role="img" aria-label="VANTA dashboard preview with sidebar, project overview, tasks, calendar, activity and charts">
+      <aside class="dash__side"><b class="dash__logo">VANTA</b><a class="on">Overview</a><a>My tasks</a><a>Projects</a><a>Calendar</a><a>Reports</a><a>Team</a></aside>
+      <div class="dash__main">
+        <div class="dash__top"><div><h3>Website relaunch</h3><small>Due Jan 24 · 12 members</small></div><span class="tag">On track</span></div>
+        <div class="dash__row">
+          <div class="panel"><h4>Progress</h4><div class="bar"><i style="width:72%"></i></div><small>72% · 31 of 43 tasks</small><div class="bar bar--b"><i style="width:45%"></i></div><small>Design · 45%</small><div class="bar bar--c"><i style="width:90%"></i></div><small>Content · 90%</small></div>
+          <div class="panel"><h4>Weekly velocity</h4><div class="bars"><i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:95%"></i></div><small>Tasks closed per day</small></div>
+          <div class="panel"><h4>January</h4><div class="mini-cal"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><b>8</b><b>9</b><b class="ev">10</b><b>11</b><b class="ev">12</b><b>13</b><b>14</b></div></div>
+        </div>
+        <div class="dash__row dash__row--2">
+          <div class="panel"><h4>Tasks</h4><div class="task"><span class="tk done"></span>Finalize homepage copy<em>Mia</em></div><div class="task"><span class="tk"></span>Build pricing page<em>Jon</em></div><div class="task"><span class="tk"></span>Run accessibility check<em>Ana</em></div></div>
+          <div class="panel"><h4>Activity</h4><ul class="tl"><li><b>Mia</b> completed Homepage copy<small>2m ago</small></li><li><b>Jon</b> commented on Pricing<small>1h ago</small></li><li><b>AI</b> flagged a deadline risk<small>3h ago</small></li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="head"><h2>Up and running in three steps.</h2></div>
+    <ol class="steps">
+      <li class="reveal"><span class="step__n">01</span><div class="step__v v1"><i></i><i></i><i></i></div><h3>Create your workspace</h3><p>Name it, invite your team, and import tasks from a spreadsheet.</p></li>
+      <li class="reveal"><span class="step__n">02</span><div class="step__v v2"><i></i><i></i><i></i></div><h3>Organize your projects</h3><p>Group work into projects, set owners, and add due dates.</p></li>
+      <li class="reveal"><span class="step__n">03</span><div class="step__v v3"><i></i><i></i><i></i></div><h3>Get more done</h3><p>Let VANTA surface what matters and automate the rest.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="benefits">
+  <div class="wrap split">
+    <div>
+      <h2>Less busywork. More breakthroughs.</h2>
+      <ul class="bens">
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><div><h3>Save time</h3><p>Automations and AI drafts cut repeat work.</p></div></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><div><h3>Stay organized</h3><p>Every task, file, and deadline has one home.</p></div></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><div><h3>Improve collaboration</h3><p>Fewer meetings, clearer ownership, faster replies.</p></div></li>
+        <li><svg width="22" height="22"><use href="#i-check"/></svg><div><h3>Understand project progress</h3><p>Live charts show risks before they slip.</p></div></li>
+      </ul>
+    </div>
+    <div class="ben-vis" aria-hidden="true">
+      <div class="big"><b>-38%</b><small>time on status updates (demo figure)</small></div>
+      <div class="spark"><i style="height:30%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:80%"></i><i style="height:100%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="testimonials">
+  <div class="wrap">
+    <div class="head"><h2>What teams could say.</h2><p>Sample testimonials: fictional demonstration content, not verified customer reviews.</p></div>
+    <div class="cards cards--3">
+      <figure class="card quote"><blockquote>“I stopped juggling five apps. My week finally has a shape.”</blockquote><figcaption><i>S</i>Sample Person, Freelance Designer</figcaption></figure>
+      <figure class="card quote"><blockquote>“Our standups got shorter because the board already tells the story.”</blockquote><figcaption><i>D</i>Demo Persona, Startup Founder</figcaption></figure>
+      <figure class="card quote"><blockquote>“Scheduling across time zones used to hurt. Now it just works.”</blockquote><figcaption><i>R</i>Example User, Remote Team Lead</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="pricing">
+  <div class="wrap">
+    <div class="head"><h2>Simple pricing that scales with you.</h2><p>Illustrative demo pricing. No real plans or payments exist.</p></div>
+    <div class="cards cards--3 price">
+      <article class="card plan"><h3>Starter</h3><p class="amt">Free</p><ul><li>Basic task management</li><li>Personal workspace</li><li>Limited projects</li></ul><a href="#signup" class="btn btn--ghost">Choose Starter</a></article>
+      <article class="card plan plan--pro"><span class="badge">Most popular</span><h3>Pro</h3><p class="amt">$12<small>/month</small></p><ul><li>Unlimited projects</li><li>AI assistant</li><li>Advanced analytics</li></ul><a href="#signup" class="btn btn--accent">Choose Pro</a></article>
+      <article class="card plan"><h3>Team</h3><p class="amt">$29<small>/month</small></p><ul><li>Team collaboration</li><li>Workflow automation</li><li>Priority support</li></ul><a href="#signup" class="btn btn--ghost">Choose Team</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap wrap--n">
+    <div class="head"><h2>Questions, answered.</h2></div>
+    <div class="faq">
+      <div class="faq__i"><h3><button aria-expanded="false" aria-controls="a1">Is VANTA a real product?<span></span></button></h3><div class="faq__a" id="a1" hidden><p>No. VANTA is a fictional product built as a front-end portfolio project.</p></div></div>
+      <div class="faq__i"><h3><button aria-expanded="false" aria-controls="a2">Can I start for free?<span></span></button></h3><div class="faq__a" id="a2" hidden><p>In this demo, the Starter plan is free. No sign-up is actually created.</p></div></div>
+      <div class="faq__i"><h3><button aria-expanded="false" aria-controls="a3">What does the AI assistant do?<span></span></button></h3><div class="faq__a" id="a3" hidden><p>It would draft plans, summarize progress, and flag deadline risks.</p></div></div>
+      <div class="faq__i"><h3><button aria-expanded="false" aria-controls="a4">Can my team collaborate in real time?<span></span></button></h3><div class="faq__a" id="a4" hidden><p>Yes, in the concept: comments, assignments, and edits update live.</p></div></div>
+      <div class="faq__i"><h3><button aria-expanded="false" aria-controls="a5">Do you store payment details?<span></span></button></h3><div class="faq__a" id="a5" hidden><p>Never. This site collects no payment data and creates no subscriptions.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="signup">
+  <div class="wrap wrap--n">
+    <h2>Ready to make work flow?</h2>
+    <p>Bring your ideas, tasks, and team together.</p>
+    <form class="form" data-demo novalidate>
+      <label class="sr" for="trial-email">Work email</label>
+      <input id="trial-email" type="email" placeholder="you@company.com" autocomplete="email" required>
+      <button class="btn btn--accent" type="submit">Start Your Free Trial</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div><a href="#top" class="logo logo--l"><span class="logo__mark"><svg viewBox="0 0 32 32" width="18" height="18"><path d="M7 9l9 15 9-15" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>VANTA</a><p>Work smarter. Achieve more.</p>
+      <form class="form form--s" data-demo novalidate><label class="sr" for="nl">Newsletter email</label><input id="nl" type="email" placeholder="Email for updates" required><button class="btn btn--accent" type="submit">Subscribe</button><p class="msg" role="status" aria-live="polite"></p></form></div>
+    <nav aria-label="Product"><h4>Product</h4><a href="#showcase">Dashboard</a><a href="#features">Features</a><a href="#pricing">Pricing</a></nav>
+    <nav aria-label="Company"><h4>Company</h4><a href="#top">About</a><a href="#testimonials">Stories</a><a href="#signup">Contact</a></nav>
+    <nav aria-label="Resources"><h4>Resources</h4><a href="#faq">FAQ</a><a href="#how">How it works</a><a href="#benefits">Solutions</a></nav>
+    <nav aria-label="Social"><h4>Social</h4><a href="#top" data-demo-link>X / Twitter</a><a href="#top" data-demo-link>LinkedIn</a><a href="#top" data-demo-link>GitHub</a></nav>
+  </div>
+  <div class="wrap foot__end"><small>© 2026 VANTA. Fictional demo project. All content is illustrative.</small></div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
